@@ -1,4 +1,4 @@
-![MetaMate 0.3.5 · Klasik oyun paneli](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.5/g1.png)
+![MetaMate 0.3.6 · Kendi kompunu oyna](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.6/g1.png)
 
 # MetaMate · Teamfight Tactics
 
@@ -7,6 +7,12 @@
 MetaMate’te maçtan önce bir kompozisyon seç, erken, orta ve son oyun dizilimlerini incele. Maç sırasında oyun panelinden şampiyonları, eşyaları ve seviye hedeflerini takip et.
 
 ![MetaMate · İlk kurulum ve güncellemeler](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.3/g3.png)
+
+### Kendi kompozisyonlarını kaydet
+
+Takım planlayıcıda erken, orta ve son oyun tahtalarını ayrı ayrı düzenle. **Kaydet** ile planına ad ver. **Panele gönder** ile dizilimini oyunda takip et.
+
+![MetaMate 0.3.6 · Takım planlayıcı](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.6/g2.png)
 
 ### Klasik oyun paneli
 
@@ -34,4 +40,4 @@ Maç bittikten sonra üst çubuktaki sürüm düğmesine bas. **Şimdi güncelle
 
 ![MetaMate 0.3.5 · Kompozisyonlar ve aktif özellikler](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.5/g2.png)
 
-[**0.3.5 sürüm notlarını oku →**](https://github.com/mrboog1ee/metamate-releases/releases/tag/v0.3.5)
+[**0.3.6 sürüm notlarını oku →**](https://github.com/mrboog1ee/metamate-releases/releases/tag/v0.3.6)
