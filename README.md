@@ -1,4 +1,4 @@
-![MetaMate · 94 şampiyon için yeni portreler](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.4/g1.png)
+![MetaMate · Oyun panelinde eşya takibi](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.4/g1.png)
 
 # MetaMate · Teamfight Tactics
 
@@ -24,6 +24,6 @@ Maç bittikten sonra üst çubuktaki sürüm düğmesine bas. **Şimdi güncelle
 | `MetaMate-Update-x64.exe` | Uygulamanın uyumlu kurulumlar için seçtiği küçük paket |
 | `latest.json` | İmzalı sürüm bilgisi ve dosya özetleri |
 
-![MetaMate 0.3.3 · Sürüm notları](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.4/g2.png)
+![MetaMate 0.3.4 · Şampiyon kartları ve eşya tarifleri](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.4/g2.png)
 
-[**0.3.4 s├╝r├╝m notlar─▒n─▒ oku →**](https://github.com/mrboog1ee/metamate-releases/releases/tag/v0.3.4)
+[**0.3.4 sürüm notlarını oku →**](https://github.com/mrboog1ee/metamate-releases/releases/tag/v0.3.4)
