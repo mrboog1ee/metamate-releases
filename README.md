@@ -1,4 +1,4 @@
-![MetaMate · Oyun panelinde eşya takibi](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.4/g1.png)
+![MetaMate 0.3.5 · Klasik oyun paneli](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.5/g1.png)
 
 # MetaMate · Teamfight Tactics
 
@@ -7,6 +7,14 @@
 MetaMate’te maçtan önce bir kompozisyon seç, erken, orta ve son oyun dizilimlerini incele. Maç sırasında oyun panelinden şampiyonları, eşyaları ve seviye hedeflerini takip et.
 
 ![MetaMate · İlk kurulum ve güncellemeler](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.3/g3.png)
+
+### Klasik oyun paneli
+
+Komplar sekmesinde aktif özellikleri, ilk dört oranını ve ortalama sırayı karşılaştır. Satıra tıkladığında seçtiğin kadro takibe alınır. Favori ve kopyalama düğmeleri seçimini korur.
+
+![MetaMate 0.3.5 · Rehber ve dizilimler](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.5/g3.png)
+
+Erken, orta ve son oyun dizilimlerini rehberden incele. İstediğin dizilimi Plan sekmesine aktar ve şampiyonları kendi tahtana göre yerleştir.
 
 ### İlk kez kuruyorsan
 
@@ -24,6 +32,6 @@ Maç bittikten sonra üst çubuktaki sürüm düğmesine bas. **Şimdi güncelle
 | `MetaMate-Update-x64.exe` | Uygulamanın uyumlu kurulumlar için seçtiği küçük paket |
 | `latest.json` | İmzalı sürüm bilgisi ve dosya özetleri |
 
-![MetaMate 0.3.4 · Şampiyon kartları ve eşya tarifleri](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.4/g2.png)
+![MetaMate 0.3.5 · Kompozisyonlar ve aktif özellikler](https://raw.githubusercontent.com/mrboog1ee/metamate-releases/main/images/v0.3.5/g2.png)
 
-[**0.3.4 sürüm notlarını oku →**](https://github.com/mrboog1ee/metamate-releases/releases/tag/v0.3.4)
+[**0.3.5 sürüm notlarını oku →**](https://github.com/mrboog1ee/metamate-releases/releases/tag/v0.3.5)
